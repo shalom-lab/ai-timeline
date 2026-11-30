@@ -3,7 +3,7 @@
     "name": "AI纪年",
     "version": "1.0.0",
     "scopeStart": "2022-11-30",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-11-30",
     "locale": "zh-CN",
     "ui": {
       "openingBg": "linear-gradient(145deg, #0B1220 0%, #1E1B4B 48%, #312E81 100%)",
@@ -6024,6 +6024,41 @@
       ]
     },
     {
+      "id": "anthropic-claude-ship-public-beta-2026-11-23",
+      "date": "2026-11-23",
+      "dateStatus": "exact",
+      "title": "推出 Claude Ship（公测）",
+      "summary": "Anthropic 推出 Claude Ship 公测：在已正式开放的 Code Review 之外，新增仍处公测的 PR Steward 与 Claude Approvals，可按团队设定的策略对 GitHub 拉取请求进行审查、修复与批准。面向 Claude Team 与 Enterprise 计划，开发者也可在 Claude Code 中使用 /ship。",
+      "category": "product",
+      "productSubcategory": "agent",
+      "companyId": "anthropic",
+      "series": "Claude",
+      "product": "Claude Ship",
+      "eventType": "public_beta",
+      "sources": [
+        {
+          "title": "Introducing Claude Ship",
+          "url": "https://claude.com/resources/articles/introducing-claude-ship",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "title": "Product updates",
+          "url": "https://claude.com/resources/product-updates",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-11-23"
+        }
+      ],
+      "relatedIds": [
+        "anthropic-claude-code-research-preview-2025-02-24"
+      ],
+      "tags": [
+        "claude-ship",
+        "code-review",
+        "github"
+      ]
+    },
+    {
       "id": "baidu-ernie-5-5-flash-preview-weights-2026-11-24",
       "date": "2026-11-24",
       "dateStatus": "exact",
@@ -6153,6 +6188,67 @@
       "product": "Astra",
       "tags": [
         "astronomy"
+      ]
+    },
+    {
+      "id": "cognition-swe-2-1-2026-11-24",
+      "date": "2026-11-24",
+      "dateStatus": "exact",
+      "title": "发布 SWE-2.1",
+      "summary": "Cognition 发布编码模型 SWE-2.1，称为相对 SWE-2 的重要升级，在 Kimi K3 上以纯强化学习训练，并称在 FrontierCode 2.0、Terminal-Bench 4.1 及网络安全相关评测上有提升。同步发布更快的 SWE-2.1 Ultrafast（与 Cerebras 合作），以及面向 Devin Security 的 SWE-2.1 Cyber。",
+      "category": "model",
+      "companyId": "cognition",
+      "series": "SWE",
+      "product": "SWE-2.1",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Introducing SWE-2.1",
+          "url": "https://cognition.com/blog/swe-2-1",
+          "publisher": "Cognition",
+          "publishedAt": "2026-11-24"
+        }
+      ],
+      "relatedIds": [
+        "cognition-devin-first-announce-2024-03-12"
+      ],
+      "tags": [
+        "swe-2.1",
+        "coding",
+        "devin"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-protein-design-2026-11-24",
+      "date": "2026-11-24",
+      "dateStatus": "exact",
+      "title": "GPT-6 展现蛋白质设计能力并经实验室测试",
+      "summary": "OpenAI 发布研究称，GPT-6 系列可仅凭推理与代码设计蛋白质结构与序列，而不调用专用生物模型来生成这些设计。与 Onava 的实验室测试中，基于 GPT-6.2 设计的蛋白质在五个靶标上显示结合迹象，改造抗体亦保留结合；专用模型仍用于提供序列并筛选待测候选。",
+      "category": "science",
+      "scienceDiscipline": "life",
+      "companyId": "openai",
+      "series": "GPT",
+      "product": "GPT-6",
+      "eventType": "first_announce",
+      "sources": [
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-11-24"
+        }
+      ],
+      "relatedIds": [
+        "openai-gpt-6-2-astra-sol-2026-11-17"
+      ],
+      "tags": [
+        "ai-for-science",
+        "protein-design",
+        "biology"
       ]
     }
   ]
