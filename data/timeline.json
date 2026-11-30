@@ -313,6 +313,12 @@
       "id": "thinking-machines",
       "name": "Thinking Machines Lab",
       "color": "#4C695C"
+    },
+    {
+      "id": "bharatgen",
+      "name": "BharatGen",
+      "color": "#A4571C",
+      "colorSoft": "#F8E8D6"
     }
   ],
   "events": [
@@ -6059,6 +6065,37 @@
       ]
     },
     {
+      "id": "anthropic-openai-vp-vnp-preprints-2026-11-23",
+      "date": "2026-11-23",
+      "dateStatus": "exact",
+      "title": "Anthropic 与 OpenAI 先后公开 VP ≠ VNP 证明主张",
+      "summary": "11 月 23 日（UTC），Anthropic 公开了一篇声称在任意域上证明 VP ≠ VNP 的预印本；OpenAI 于次日（UTC）也公开了相关预印本。两方均附 Lean 代码。VP 与 VNP 是代数复杂性类，这不是 P 与 NP 问题；本条记录的是证明主张的公开，不是学界确认。",
+      "category": "science",
+      "scienceDiscipline": "math",
+      "companyId": "anthropic",
+      "eventType": "first_announce",
+      "sources": [
+        {
+          "title": "VP ≠ VNP: paper and Lean proof (GitHub release record)",
+          "url": "https://github.com/anthropics/formal-math/pull/51",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "title": "VP and VNP are different (GitHub release record)",
+          "url": "https://github.com/openai/math/pull/5",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-11-24"
+        }
+      ],
+      "tags": [
+        "algebraic-complexity",
+        "vp-vnp",
+        "lean",
+        "preprint"
+      ]
+    },
+    {
       "id": "baidu-ernie-5-5-flash-preview-weights-2026-11-24",
       "date": "2026-11-24",
       "dateStatus": "exact",
@@ -6249,6 +6286,69 @@
         "ai-for-science",
         "protein-design",
         "biology"
+      ]
+    },
+    {
+      "id": "openai-matrix-multiplication-exponent-2026-11-24",
+      "date": "2026-11-24",
+      "dateStatus": "exact",
+      "title": "OpenAI 公开预印本，称方阵乘法指数恰为 9/4",
+      "summary": "OpenAI 声称为任意域上的方阵乘法给出了与 9/4 上界匹配的下界。随附的 Lean 形式化覆盖无除法电路中的指数结论，不等同于核验论文中的全部断言。",
+      "category": "science",
+      "scienceDiscipline": "math",
+      "companyId": "openai",
+      "eventType": "first_announce",
+      "sources": [
+        {
+          "title": "The matrix multiplication exponent is nine fourths",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-11-24"
+        },
+        {
+          "title": "November 24 release: Euclidean tensor geometry and its applications",
+          "url": "https://github.com/openai/math/blob/main/history.md#november-24-2026",
+          "publisher": "OpenAI"
+        }
+      ],
+      "tags": [
+        "algebraic-complexity",
+        "matrix-multiplication",
+        "lean",
+        "preprint"
+      ]
+    },
+    {
+      "id": "bharatgen-patram-1-5-2026-11-26",
+      "date": "2026-11-26",
+      "dateStatus": "exact",
+      "title": "BharatGen 开放 Patram 1.5 权重",
+      "summary": "印度 BharatGen 开放文档视觉语言模型 Patram 1.5 的权重，面向扫描件、手写件和混合语言文档，可进行文档解析、字段提取和问答。权重可在 Hugging Face 下载，采用 Apache 2.0 许可。",
+      "category": "model",
+      "companyId": "bharatgen",
+      "series": "Patram",
+      "product": "Patram 1.5",
+      "eventType": "open_weights",
+      "sources": [
+        {
+          "title": "Introducing Patram 1.5",
+          "url": "https://bharatgen.com/blogs/introducing-patram-1-5/",
+          "publisher": "BharatGen",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "title": "Patram 1.5 model card and weights",
+          "url": "https://huggingface.co/bharatgenai/Patram1.5-7B",
+          "publisher": "BharatGen"
+        }
+      ],
+      "tags": [
+        "open-weights",
+        "document-understanding",
+        "multilingual"
+      ],
+      "capabilities": [
+        "vision"
       ]
     }
   ]
