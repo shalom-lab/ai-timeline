@@ -3,7 +3,7 @@
     "name": "AI纪年",
     "version": "1.0.0",
     "scopeStart": "2022-11-30",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-07",
     "locale": "zh-CN",
     "ui": {
       "openingBg": "linear-gradient(145deg, #0B1220 0%, #1E1B4B 48%, #312E81 100%)",
@@ -6350,6 +6350,185 @@
       "capabilities": [
         "vision"
       ]
-    }
+    },
+  {
+    "id": "deepmind-cellgemma-2026-12-01",
+    "date": "2026-12-01",
+    "dateStatus": "exact",
+    "title": "DeepMind 开放 CellGemma 并公布实验室验证",
+    "summary": "Google DeepMind 发布开放模型 CellGemma（基于 Gemma 4 E4B，Apache 2.0），用于预测人体细胞对药物、细胞因子和基因扰动等处理的反应，并可在单张工作站 GPU 上做虚拟筛选。官方称，与合作者在甲状腺癌细胞系中的实验显示，该模型优先出的候选药物可提高 GPNMB 表达，使原本不敏感的肿瘤细胞能被 GPNMB CAR-T 清除；文中将其表述为实验室概念验证，而非人体疗效证据。权重已在 Hugging Face 提供。",
+    "category": "science",
+    "scienceDiscipline": "life",
+    "companyId": "deepmind",
+    "series": "Gemma",
+    "product": "CellGemma",
+    "eventType": "open_source",
+    "sources": [
+      {
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "publisher": "Google DeepMind",
+        "publishedAt": "2026-12-01"
+      },
+      {
+        "title": "CellGemma model card and weights",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "tags": [
+      "ai-for-science",
+      "cell-biology",
+      "open-weights",
+      "gemma"
+    ]
+  },
+  {
+    "id": "google-gemini-4-live-2026-12-02",
+    "date": "2026-12-02",
+    "dateStatus": "exact",
+    "title": "发布 Gemini 4 Live 与 Live Translate",
+    "summary": "Google 发布实时音视频模型 Gemini 4 Live 与 Gemini 4 Live Translate。官方称 Live 相较 Gemini 3.8 Live 将首次音频时延降至 0.39 秒，并提供可调思考等级、两千余种预设音色，以及面向 Tier 3 项目的定制音色复制；Live Translate 覆盖 70 余种语言，官方称初始等待时间接近减半。Live 已在 Antigravity 与 Gemini 应用中可用，并在 Google AI Studio、Gemini Live API 与 Search 滚动上线；Live Translate 在 Google 翻译与 Meet 滚动上线。",
+    "category": "model",
+    "companyId": "google",
+    "series": "Gemini",
+    "product": "Gemini 4 Live",
+    "eventType": "ga",
+    "sources": [
+      {
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "publisher": "Google",
+        "publishedAt": "2026-12-02"
+      }
+    ],
+    "relatedIds": [
+      "google-gemini-4-neon-2026-11-18"
+    ],
+    "tags": [
+      "gemini-4",
+      "live",
+      "audio",
+      "translation"
+    ],
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "vision",
+      "audio"
+    ]
+  },
+  {
+    "id": "google-medgemma-2-2026-12-03",
+    "date": "2026-12-03",
+    "dateStatus": "exact",
+    "title": "开放 MedGemma 2 权重",
+    "summary": "Google 发布面向健康开发者的开放模型 MedGemma 2（基于 Gemma 4）：26B MoE 在推理时约激活 40 亿参数，另有面向手机和电脑端侧的 E4B。官方称其可支撑查询电子病历（FHIR）、计算临床评分并引用指南等工具调用，供开发者在本地或私有环境构建需医师把关的应用。权重已在 Hugging Face 等渠道提供。",
+    "category": "model",
+    "companyId": "google",
+    "series": "MedGemma",
+    "product": "MedGemma 2",
+    "eventType": "open_weights",
+    "sources": [
+      {
+        "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+        "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+        "publisher": "Google",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "title": "MedGemma 2 26B model card and weights",
+        "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+        "publisher": "Hugging Face"
+      }
+    ],
+    "tags": [
+      "medgemma",
+      "open-weights",
+      "healthcare"
+    ],
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "vision"
+    ]
+  },
+  {
+    "id": "minimax-m4-2026-12-03",
+    "date": "2026-12-03",
+    "dateStatus": "exact",
+    "title": "发布 MiniMax M4",
+    "summary": "MiniMax 发布原生多模态旗舰模型 M4：总参 2.74T，每 token 激活 66B，上下文 100 万 token。官方称将经 API 提供，并表示权重将在安全评估完成后于未来数周开放，目前尚未放出。平台发布日志将发布日记为 12 月 3 日；同日官方账号同步宣布，技术长文于 12 月 4 日刊出。",
+    "category": "model",
+    "companyId": "minimax",
+    "series": "MiniMax-M",
+    "product": "MiniMax M4",
+    "eventType": "ga",
+    "sources": [
+      {
+        "title": "Models release notes (MiniMax M4, Dec. 3, 2026)",
+        "url": "https://platform.minimax.io/docs/release-notes/models",
+        "publisher": "MiniMax",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+        "url": "https://www.minimax.io/blog/m4",
+        "publisher": "MiniMax",
+        "publishedAt": "2026-12-04"
+      }
+    ],
+    "relatedIds": [
+      "minimax-m2-2025-10-27"
+    ],
+    "tags": [
+      "minimax-m4",
+      "moe",
+      "multimodal"
+    ],
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "vision"
+    ]
+  },
+  {
+    "id": "alibaba-qwen4-35b-a3b-weights-2026-12-04",
+    "date": "2026-12-04",
+    "dateStatus": "exact",
+    "title": "开放 Qwen4-35B-A3B 权重",
+    "summary": "阿里以 Apache 2.0 开放 Qwen4 系列型号 Qwen4-35B-A3B 的权重：稀疏 MoE，总参约 35B、每 token 激活约 3B，原生支持文本、图像与视频输入，上下文 1,048,576 token。权重已在官方 Hugging Face 仓库提供。这是 11 月 16 日发布 Qwen4-Max 时预告将随后开放的较小规格权重。",
+    "category": "model",
+    "companyId": "alibaba",
+    "series": "Qwen",
+    "product": "Qwen4-35B-A3B",
+    "eventType": "open_weights",
+    "sources": [
+      {
+        "title": "Qwen4-35B-A3B model card and weights",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "publisher": "Qwen"
+      },
+      {
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
+        "publisher": "Hugging Face",
+        "publishedAt": "2026-12-04"
+      }
+    ],
+    "relatedIds": [
+      "alibaba-qwen4-max-2026-11-16"
+    ],
+    "tags": [
+      "qwen4",
+      "open-weights",
+      "moe"
+    ],
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "vision"
+    ]
+  }
   ]
 }
