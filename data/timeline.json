@@ -3,7 +3,7 @@
     "name": "AI纪年",
     "version": "1.0.0",
     "scopeStart": "2022-11-30",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-14",
     "locale": "zh-CN",
     "ui": {
       "openingBg": "linear-gradient(145deg, #0B1220 0%, #1E1B4B 48%, #312E81 100%)",
@@ -6528,6 +6528,246 @@
       "chat",
       "reasoning",
       "vision"
+    ]
+  },
+  {
+    "id": "anthropic-invariant-subspace-counterexample-2026-12-02",
+    "date": "2026-12-02",
+    "dateStatus": "exact",
+    "title": "Anthropic 公开 ℓ² 上不变子空间问题的反例",
+    "summary": "Anthropic 在其 formal-math 仓库公开论文《A counterexample to the invariant subspace problem on ℓ²》及 Lean 4 形式化：构造 ℓ² 上一个有界线性算子，其闭不变子空间只有 {0} 和 ℓ²，从而给出可分无穷维复 Hilbert 空间上不变子空间问题的否定答案。论文署名为 Anthropic 的 Claude，仓库说明称结果由内部 Claude 研究模型发现，Anthropic 研究人员阅读并确认了论证。本条记录的是该主张及其形式化的公开。",
+    "category": "science",
+    "scienceDiscipline": "math",
+    "companyId": "anthropic",
+    "series": "Claude",
+    "eventType": "first_announce",
+    "sources": [
+      {
+        "title": "A counterexample to the invariant subspace problem on l^2 (GitHub release record)",
+        "url": "https://github.com/anthropics/formal-math/pull/72",
+        "publisher": "Anthropic",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "title": "isp-hilbert-spaces: paper and Lean 4 formalization",
+        "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+        "publisher": "Anthropic"
+      }
+    ],
+    "tags": [
+      "invariant-subspace-problem",
+      "functional-analysis",
+      "lean",
+      "formal-verification"
+    ]
+  },
+  {
+    "id": "openai-smooth-poincare-4d-counterexample-2026-12-04",
+    "date": "2026-12-04",
+    "dateStatus": "exact",
+    "title": "OpenAI 公开四维光滑庞加莱猜想的反例",
+    "summary": "OpenAI 在其 math 仓库公开六篇关于 exotic 四维球面的预印本（版本日期 12 月 4 日），构造与标准四维球面同胚但不微分同胚的光滑流形，从而否定四维光滑庞加莱猜想。随附的 Lean 形式化针对“四维光滑庞加莱猜想为假”这一命题；无穷多个 exotic 球面、Yamabe 不变量等其他论文结论不在该形式化范围内。本条记录的是证明主张的公开。",
+    "category": "science",
+    "scienceDiscipline": "math",
+    "companyId": "openai",
+    "eventType": "first_announce",
+    "sources": [
+      {
+        "title": "December 4 release: Exotic four-spheres and the smooth Poincaré conjecture",
+        "url": "https://github.com/openai/math/blob/main/history.md#december-4-2026",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "title": "Exotic four-spheres detected by Khovanov homology (December 4, 2026 edition)",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization (GitHub release record)",
+        "url": "https://github.com/openai/math/pull/7",
+        "publisher": "OpenAI"
+      }
+    ],
+    "tags": [
+      "smooth-poincare-conjecture",
+      "topology",
+      "lean",
+      "preprint"
+    ]
+  },
+  {
+    "id": "google-nano-banana-3-2026-12-08",
+    "date": "2026-12-08",
+    "dateStatus": "exact",
+    "title": "发布图像模型 Nano Banana 3",
+    "summary": "Google 发布图像生成与编辑模型 Nano Banana 3，支持点选或用提示分离图中单个对象、把图像拆成可编辑图层、透明背景，以及按十六进制色值改色、指定字体等编辑控制，并改进多轮编辑与角色一致性。发布当日起可在 Gemini 应用、Google AI Studio / Gemini API、Google Flow、Gemini for business 等使用，具体功能因产品而异。",
+    "category": "model",
+    "companyId": "google",
+    "series": "Nano Banana",
+    "product": "Nano Banana 3",
+    "eventType": "ga",
+    "sources": [
+      {
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "publisher": "Google",
+        "publishedAt": "2026-12-08"
+      }
+    ],
+    "tags": [
+      "nano-banana",
+      "image-generation",
+      "image-editing"
+    ],
+    "capabilities": [
+      "image"
+    ]
+  },
+  {
+    "id": "midjourney-v9-2026-12-09",
+    "date": "2026-12-09",
+    "dateStatus": "exact",
+    "title": "Midjourney V9 作为默认版本发布",
+    "summary": "Midjourney 官方版本文档记载，V9 于 2026 年 12 月 9 日作为默认版本发布，接替此前的默认版本 V8.2。官方称 V9 更贴近提示，提示长度可比 V8.2 长至四倍，文字渲染更可靠；并提供 Thinking 模式、取代原 2K 放大的 4K 放大器，以及单向平铺参数 --tile x / --tile y。",
+    "category": "model",
+    "companyId": "midjourney",
+    "series": "Midjourney",
+    "product": "Midjourney V9",
+    "eventType": "ga",
+    "sources": [
+      {
+        "title": "Version – Midjourney Docs (V9)",
+        "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+        "publisher": "Midjourney"
+      }
+    ],
+    "tags": [
+      "midjourney",
+      "image-generation"
+    ],
+    "capabilities": [
+      "image"
+    ]
+  },
+  {
+    "id": "deepmind-alphafold-kinome-2026-12-10",
+    "date": "2026-12-10",
+    "dateStatus": "exact",
+    "title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测",
+    "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何磷酸化目标蛋白上的位点，并为每个位点给出候选激酶排序及置信度评分。DeepMind 与 EMBL-EBI 在 AlphaFold Database 发布覆盖人类和五种模式生物的 1.5 亿余条激酶信号预测（非商业科研免费使用）；官方称与 Francis Crick 研究所合作的裂殖酵母活细胞实验支持了模型对新靶点的预测。论文以预印本形式公开。",
+    "category": "science",
+    "scienceDiscipline": "life",
+    "companyId": "deepmind",
+    "series": "AlphaFold",
+    "product": "AlphaFold Kinome",
+    "eventType": "first_announce",
+    "sources": [
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "publisher": "Google DeepMind",
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "title": "Structure-based prediction of kinase signalling across evolution (preprint)",
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+        "publisher": "Google DeepMind"
+      }
+    ],
+    "relatedIds": [
+      "google-deepmind-alphafold3-2024-05-08"
+    ],
+    "tags": [
+      "ai-for-science",
+      "alphafold",
+      "cell-signaling",
+      "kinase"
+    ]
+  },
+  {
+    "id": "openai-gpt-6-3-astra-2026-12-11",
+    "date": "2026-12-11",
+    "dateStatus": "exact",
+    "title": "发布 GPT-6.3 Astra",
+    "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，称其在编码、视觉设计与专业工作上提升，并首次能直接感知音频与视频中的声音和动作；API 价格与 GPT-6.2 Astra 相同。发布当日起在 ChatGPT 与 Codex 向 Plus、Pro、Business、Edu、Enterprise 用户滚动开放，并在 API 以 gpt-6.3-astra 提供。",
+    "category": "model",
+    "companyId": "openai",
+    "series": "GPT",
+    "product": "GPT-6.3 Astra",
+    "eventType": "ga",
+    "sources": [
+      {
+        "title": "Introducing GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-11"
+      },
+      {
+        "title": "ChatGPT release notes: GPT-6.3 Astra in ChatGPT",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-11"
+      }
+    ],
+    "relatedIds": [
+      "openai-gpt-6-2-astra-sol-2026-11-17"
+    ],
+    "tags": [
+      "gpt-6.3",
+      "astra",
+      "audio",
+      "video-understanding"
+    ],
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "vision",
+      "audio"
+    ]
+  },
+  {
+    "id": "openai-schanuel-abc-dedekind-rh-preprints-2026-12-12",
+    "date": "2026-12-12",
+    "dateStatus": "exact",
+    "title": "OpenAI 公开 Schanuel 猜想、abc 猜想与 Dedekind ζ 函数扩展黎曼猜想等预印本",
+    "summary": "OpenAI 在其 math 仓库新增十二篇数学预印本（版本日期 12 月 11 日），涉及 Schanuel 猜想及其 p 进形式、abc 猜想、Dedekind ζ 函数的扩展黎曼猜想等；其中 Dedekind ζ 函数的结论在有理数情形即黎曼猜想，而黎曼猜想此前已有 Alpöge 与 Claude 的 Lean 证明公开。仓库为部分结论提供 Lean 形式化；发布该批次的 PR 说明写明准备时未运行 Lean 与 Comparator。本条记录的是证明主张的公开，不是学界确认。",
+    "category": "science",
+    "scienceDiscipline": "math",
+    "companyId": "openai",
+    "eventType": "first_announce",
+    "sources": [
+      {
+        "title": "December 12 release: transcendence, Diophantine problems and the extended Riemann hypothesis",
+        "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "title": "Add December 12 mathematics manuscripts and Lean formalizations (GitHub release record)",
+        "url": "https://github.com/openai/math/pull/8",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "title": "Schanuel’s conjecture (December 11, 2026 edition)",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md",
+        "publisher": "OpenAI",
+        "publishedAt": "2026-12-11"
+      }
+    ],
+    "relatedIds": [
+      "anthropic-alpoge-claude-riemann-proof-2026-11-20",
+      "openai-matrix-multiplication-exponent-2026-11-24"
+    ],
+    "tags": [
+      "number-theory",
+      "schanuel",
+      "abc-conjecture",
+      "riemann-hypothesis",
+      "lean",
+      "preprint"
     ]
   }
   ]
