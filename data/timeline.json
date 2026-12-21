@@ -3,7 +3,7 @@
     "name": "AI纪年",
     "version": "1.0.0",
     "scopeStart": "2022-11-30",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-21",
     "locale": "zh-CN",
     "ui": {
       "openingBg": "linear-gradient(145deg, #0B1220 0%, #1E1B4B 48%, #312E81 100%)",
@@ -319,6 +319,11 @@
       "name": "BharatGen",
       "color": "#A4571C",
       "colorSoft": "#F8E8D6"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "color": "#FA500F"
     }
   ],
   "events": [
@@ -6769,6 +6774,312 @@
       "lean",
       "preprint"
     ]
-  }
+  },
+    {
+      "id": "openai-skydive-macos-2026-12-14",
+      "date": "2026-12-14",
+      "dateStatus": "exact",
+      "title": "推出 Skydive 电脑操作界面（macOS）",
+      "summary": "OpenAI 推出 Skydive：在 ChatGPT 桌面应用中让 ChatGPT 实时查看并操作 Mac 上的应用，用户可用文字或语音下达指令并随时介入引导。官方称其速度比 ChatGPT 现有的 computer use 能力快 10 倍以上，由 GPT-6 模型家族在 computer use 上的改进支撑。当日开始向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户推送；页面注明 12 月 18 日起也在 Windows 版 ChatGPT 桌面应用提供。",
+      "category": "product",
+      "productSubcategory": "agent",
+      "companyId": "openai",
+      "series": "ChatGPT",
+      "product": "Skydive",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-14"
+        }
+      ],
+      "relatedIds": [
+        "openai-operator-research-preview-2025-01-23"
+      ],
+      "tags": [
+        "skydive",
+        "computer-use",
+        "chatgpt-desktop"
+      ]
+    },
+    {
+      "id": "openai-beals-conjecture-preprints-2026-12-14",
+      "date": "2026-12-14",
+      "dateStatus": "exact",
+      "title": "OpenAI 公开 Beal 猜想的证明主张等预印本",
+      "summary": "OpenAI 在其 math 仓库新增四篇数学预印本（版本日期 12 月 14 日），进一步发展算术张量几何，研究完全幂之和与 powerful 数之间的间隔；其中一篇给出 Beal 猜想的证明，并由此得到费马大定理的新证明，另一篇解决关于三个连续 powerful 数的 Erdős–Mollin–Walsh 猜想。仓库为 Beal 猜想与费马大定理提供 Lean 形式化；发布该批次的 PR 说明写明准备时未重新运行 Lean 与 Comparator。本条记录的是证明主张的公开，不是学界确认。",
+      "category": "science",
+      "scienceDiscipline": "math",
+      "companyId": "openai",
+      "eventType": "first_announce",
+      "sources": [
+        {
+          "title": "December 14 release: Beal’s conjecture and powerful progressions",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "Add December 14 mathematics manuscripts and Lean formalizations (GitHub release record)",
+          "url": "https://github.com/openai/math/pull/9",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Beal’s conjecture and primes of order three (December 14, 2026 edition)",
+          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-14"
+        }
+      ],
+      "relatedIds": [
+        "openai-schanuel-abc-dedekind-rh-preprints-2026-12-12"
+      ],
+      "tags": [
+        "number-theory",
+        "beal-conjecture",
+        "fermat-last-theorem",
+        "lean",
+        "preprint"
+      ]
+    },
+    {
+      "id": "meta-muse-video-2-image-2-2026-12-16",
+      "date": "2026-12-16",
+      "dateStatus": "exact",
+      "title": "发布 Muse Video 2 与 Muse Image 2",
+      "summary": "Meta 发布视频生成模型 Muse Video 2 与图像模型 Muse Image 2，可在 Muse 中使用，也可供智能体通过 API 调用。官方页面列出 Muse Video 2 单条最长 30 秒、可用图像、视频或音频作参考，并展示视频编辑、续写与多模态参考等用法；页面标价 Muse Video 2 每秒输入与输出视频 0.08 美元，Muse Image 2 每张图像 0.01 美元。",
+      "category": "model",
+      "companyId": "meta",
+      "series": "Muse",
+      "product": "Muse Video 2 / Muse Image 2",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Introducing Muse Video 2 and Muse Image 2",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "publisher": "Meta",
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "tags": [
+        "muse",
+        "video-generation",
+        "image-generation"
+      ],
+      "capabilities": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "google-gemini-live-1-duplex-1-2026-12-16",
+      "date": "2026-12-16",
+      "dateStatus": "exact",
+      "title": "发布 Gemini Live 1 与 Gemini Live Duplex 1",
+      "summary": "Google 发布两款实时音视频对话模型：Gemini Live 1 是面向全球规模语音智能体的生产级实时对话模型，支持 70 余种语言；Gemini Live Duplex 1 是 Google 的全双工模型，可同时看、听、说。两者基于 Gemini 4 Live 的升级基础，并沿用 Gemini Transcribe 1 发布时引入的音频模型命名方式。当日可在 Google AI Studio 试用两款模型并通过 Live Interactions API 构建应用；Gemini Live 1 同时在 Gemini 应用移动端上线。",
+      "category": "model",
+      "companyId": "google",
+      "series": "Gemini",
+      "product": "Gemini Live 1 / Gemini Live Duplex 1",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "relatedIds": [
+        "google-gemini-4-live-2026-12-02"
+      ],
+      "tags": [
+        "gemini-live",
+        "full-duplex",
+        "audio",
+        "realtime"
+      ],
+      "capabilities": [
+        "chat",
+        "vision",
+        "audio"
+      ]
+    },
+    {
+      "id": "google-gemini-titanium-2026-12-16",
+      "date": "2026-12-16",
+      "dateStatus": "exact",
+      "title": "发布网络安全模型 Gemini Titanium",
+      "summary": "Google 发布面向网络防御的前沿网络安全模型 Gemini Titanium，用于漏洞发现、修补与红队测试。该模型仅向经批准的合作伙伴开放，通过 Fairwind 计划中新增的、需额外审查的 Fairwind Beacon 层级提供；官方称后续会逐步向更多合作伙伴、政府机构和关键基础设施提供者开放。",
+      "category": "model",
+      "companyId": "google",
+      "series": "Gemini",
+      "product": "Gemini Titanium",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "tags": [
+        "gemini",
+        "cybersecurity",
+        "limited-access"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mistral-5-nano-flash-preview-weights-2026-12-17",
+      "date": "2026-12-17",
+      "dateStatus": "exact",
+      "title": "Mistral 以预览形式开放 Mistral 5 Nano 与 Flash 权重",
+      "summary": "Mistral AI 宣布 Mistral 5 系列（又称 NemoChonks）预览版：Mistral 5 Nano（总参数 950 亿，激活 70 亿）与 Mistral 5 Flash（总参数 4220 亿，激活 240 亿），与 NVIDIA 及 Nemotron Coalition 合作开发。两款均为开放权重 MoE 模型，采用 Mistral Ecosystem Open-Weight 5 许可，权重在 Hugging Face 提供，也可通过 API 使用；官方说明这是预览发布，后续还会改进。",
+      "category": "model",
+      "companyId": "mistral",
+      "series": "Mistral 5",
+      "product": "Mistral 5 Nano / Mistral 5 Flash",
+      "eventType": "open_weights",
+      "sources": [
+        {
+          "title": "Mistral 5. Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5",
+          "publisher": "Mistral AI",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "NemoChonk-Flash-422B-A24B-Preview model card",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "publisher": "Hugging Face"
+        },
+        {
+          "title": "NemoChonk-Nano-95B-A7B-Preview model card",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "publisher": "Hugging Face"
+        }
+      ],
+      "tags": [
+        "mistral-5",
+        "open-weights",
+        "preview",
+        "moe"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision"
+      ]
+    },
+    {
+      "id": "google-gemini-helium-2026-12-18",
+      "date": "2026-12-18",
+      "dateStatus": "exact",
+      "title": "发布 Gemini Helium",
+      "summary": "Google 发布面向高吞吐工作负载、并行子智能体与复杂日常任务的模型 Gemini Helium，定位为兼顾速度与成本效率。官方称其在默认思考设置下达到 Gemini Hydrogen 的最高智能得分，同时输出 token 少 40% 以上；上下文窗口 100 万 token。当日起在 Gemini API、Google AI Studio、Google Antigravity、Gemini for business、Gemini 应用推出，并向 Google AI Pro 与 Ultra 订阅用户在 Google 搜索 AI Mode 中推出。",
+      "category": "model",
+      "companyId": "google",
+      "series": "Gemini",
+      "product": "Gemini Helium",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "relatedIds": [
+        "google-gemini-4-hydrogen-2026-11-12"
+      ],
+      "tags": [
+        "gemini",
+        "helium",
+        "efficiency"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "openai-gpt-live-1-2-full-duplex-video-2026-12-18",
+      "date": "2026-12-18",
+      "dateStatus": "exact",
+      "title": "发布 GPT-Live-1.2，支持全双工视频",
+      "summary": "OpenAI 发布语音模型 GPT-Live-1.2，将 GPT-Live 的全双工架构扩展到实时视频，可同时听、说、看。GPT-Live-1.2 成为 ChatGPT、Codex 等面向 Plus、Pro、Business、Enterprise 用户的默认语音模型，GPT-Live-1.2 Quip 成为 ChatGPT 免费与 Go 用户的默认语音模型；实时视频与屏幕共享在 iOS 和 Android 版 ChatGPT 提供。开发者也可在 OpenAI API 中使用，包括全双工视频能力。",
+      "category": "product",
+      "productSubcategory": "voice",
+      "companyId": "openai",
+      "series": "GPT-Live",
+      "product": "GPT-Live-1.2",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "relatedIds": [
+        "openai-gpt-live-1-api-2026-09-10"
+      ],
+      "tags": [
+        "gpt-live",
+        "full-duplex",
+        "video",
+        "voice"
+      ]
+    },
+    {
+      "id": "openai-birch-swinnerton-dyer-preprints-2026-12-19",
+      "date": "2026-12-19",
+      "dateStatus": "exact",
+      "title": "OpenAI 公开 Birch–Swinnerton-Dyer 秩猜想等预印本",
+      "summary": "OpenAI 在其 math 仓库新增四篇数学预印本（版本日期 12 月 19 日），给出 ℚ 上每条椭圆曲线的秩猜想证明、这些曲线及其对称幂的黎曼猜想，以及数域上阿贝尔簇的 Tate–Shafarevich 群有限性；ℚ 上的秩结果一般不确定首项系数。同批还有正特征下除子的 Tate 猜想一文，由此推出整体函数域上的完整 Birch–Swinnerton-Dyer 公式。仓库为部分结论提供 Lean 形式化；发布该批次的 PR 说明写明比对了 Comparator 陈述，但未在本地运行 Lean 或 Comparator。本条记录的是证明主张的公开，不是学界确认。",
+      "category": "science",
+      "scienceDiscipline": "math",
+      "companyId": "openai",
+      "eventType": "first_announce",
+      "sources": [
+        {
+          "title": "December 19 release: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "Add December 19 mathematics manuscripts and Lean formalizations (GitHub release record)",
+          "url": "https://github.com/openai/math/pull/10",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-20"
+        },
+        {
+          "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ (December 19, 2026 edition)",
+          "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-19"
+        }
+      ],
+      "relatedIds": [
+        "openai-beals-conjecture-preprints-2026-12-14"
+      ],
+      "tags": [
+        "number-theory",
+        "birch-swinnerton-dyer",
+        "tate-shafarevich",
+        "lean",
+        "preprint"
+      ]
+    }
   ]
 }
