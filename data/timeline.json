@@ -3,7 +3,7 @@
     "name": "AI纪年",
     "version": "1.0.0",
     "scopeStart": "2022-11-30",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "locale": "zh-CN",
     "ui": {
       "openingBg": "linear-gradient(145deg, #0B1220 0%, #1E1B4B 48%, #312E81 100%)",
@@ -7077,6 +7077,188 @@
         "number-theory",
         "birch-swinnerton-dyer",
         "tate-shafarevich",
+        "lean",
+        "preprint"
+      ]
+    },
+    {
+      "id": "anthropic-claude-opus-5-6-sonnet-5-6-2026-12-21",
+      "date": "2026-12-21",
+      "dateStatus": "exact",
+      "title": "发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，称二者相对 Opus 5.5 与 Sonnet 5.5 在编码、分析与视觉空间任务上提升，价格不变。两款模型当日起在 Claude 应用、Claude Platform 以及 AWS、Google Cloud、Microsoft Foundry 提供；付费方案可用两款，免费方案默认使用 Sonnet 5.6。官方同时说明对生物、网络安全、密码学及部分大模型预训练研究请求设置了防护。",
+      "category": "model",
+      "companyId": "anthropic",
+      "series": "Claude",
+      "product": "Claude Opus 5.6 / Sonnet 5.6",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-21"
+        }
+      ],
+      "relatedIds": [
+        "anthropic-claude-opus-5-5-2026-09-22",
+        "anthropic-claude-sonnet-5-5-2026-09-28"
+      ],
+      "tags": [
+        "claude-5.6",
+        "opus",
+        "sonnet"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-voyager-preview-2026-12-21",
+      "date": "2026-12-21",
+      "dateStatus": "exact",
+      "title": "推出 OpenAI Voyager，并以邀请制预览提供 GPT-Ada",
+      "summary": "OpenAI 推出 Voyager 计划，向少数企业与研究机构提前开放更前沿的模型能力。首个通过该计划提供的模型是 GPT-Ada；官方系统卡附页写明，它以面向少数受信企业的有限邀请制预览提供，合作方可通过 Codex、OpenAI API 与合作平台使用。",
+      "category": "model",
+      "companyId": "openai",
+      "series": "GPT",
+      "product": "GPT-Ada",
+      "eventType": "research_preview",
+      "sources": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+          "url": "https://deploymentsafety.openai.com/gpt-ada",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-21"
+        }
+      ],
+      "relatedIds": [
+        "openai-gpt-6-3-astra-2026-12-11"
+      ],
+      "tags": [
+        "gpt-ada",
+        "voyager",
+        "limited-preview"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "audio"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-2026-12-21",
+      "date": "2026-12-21",
+      "dateStatus": "exact",
+      "title": "发布 GPT-6.2 Cyber",
+      "summary": "OpenAI 发布面向授权网络安全工作的模型 GPT-6.2 Cyber，用于发现漏洞、修补相关缺陷并检验补丁。GPT-6.2 Cyber 向部分 Daybreak Red 客户提供，包括通过 Amazon Bedrock；全部 Daybreak Red 客户同时获得限制更少的 GPT-6.3 Astra。",
+      "category": "model",
+      "companyId": "openai",
+      "series": "GPT",
+      "product": "GPT-6.2 Cyber",
+      "eventType": "ga",
+      "sources": [
+        {
+          "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-21"
+        }
+      ],
+      "relatedIds": [
+        "openai-gpt-6-cyber-2026-11-05"
+      ],
+      "tags": [
+        "gpt-6.2",
+        "cyber",
+        "daybreak"
+      ],
+      "capabilities": [
+        "chat",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "zhipu-glm-5-4-weights-2026-12-23",
+      "date": "2026-12-23",
+      "dateStatus": "exact",
+      "title": "智谱开放 GLM-5.4 权重",
+      "summary": "智谱在 Hugging Face 的 zai-org/GLM-5.4 仓库公开 GLM-5.4 权重；该仓库于 2026-12-23 完成首次提交，并提供模型卡与 GLM-5.4 License。11 月 23 日发布时，官方曾说明公开权重尚未发布。",
+      "category": "model",
+      "companyId": "zhipu",
+      "series": "GLM",
+      "product": "GLM-5.4",
+      "eventType": "open_weights",
+      "sources": [
+        {
+          "title": "zai-org/GLM-5.4",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "publisher": "Z.ai",
+          "publishedAt": "2026-12-23"
+        }
+      ],
+      "relatedIds": [
+        "zhipu-glm-5-4-2026-11-23"
+      ],
+      "tags": [
+        "glm",
+        "open-weights",
+        "loop-transformer"
+      ],
+      "capabilities": [
+        "chat",
+        "vision",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "openai-bsd-abelian-varieties-preprints-2026-12-25",
+      "date": "2026-12-25",
+      "dateStatus": "exact",
+      "title": "OpenAI 公开阿贝尔簇上完整 Birch–Swinnerton-Dyer 公式等预印本",
+      "summary": "OpenAI 在其 math 仓库新增八篇数学预印本（版本日期 12 月 25 日），主张对数域上每个阿贝尔簇，其 Hasse–Weil L 函数在 1 处的零点阶等于 Mordell–Weil 秩，且首项系数等于 Birch–Swinnerton-Dyer 公式给出的算术值；同批还包括 ℚ 上椭圆曲线的强 Birch–Swinnerton-Dyer 猜想等文稿。仓库为相关结论提供 Lean 形式化。本条记录的是证明主张的公开，不是学界确认。",
+      "category": "science",
+      "scienceDiscipline": "math",
+      "companyId": "openai",
+      "eventType": "first_announce",
+      "sources": [
+        {
+          "title": "December 25 release: The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-25-2026",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "Add December 25 mathematics manuscripts and Lean formalizations (GitHub release record)",
+          "url": "https://github.com/openai/math/pull/11",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields (December 25, 2026 edition)",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-25"
+        }
+      ],
+      "relatedIds": [
+        "openai-birch-swinnerton-dyer-preprints-2026-12-19"
+      ],
+      "tags": [
+        "number-theory",
+        "birch-swinnerton-dyer",
+        "abelian-varieties",
         "lean",
         "preprint"
       ]
